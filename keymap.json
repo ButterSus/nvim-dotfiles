@@ -151,7 +151,7 @@
   },
   // Opening panels
   {
-    "context": "!((Editor && (mode != full || vim_mode == insert)) || Terminal || search)",
+    "context": "!((Editor && (mode != full || vim_mode == insert || vim_mode == replace)) || Terminal || search)",
     "bindings": {
       "space g g": "git_panel::Toggle",
       "space g l": "git_graph::Open",
@@ -164,7 +164,7 @@
   },
   // Navigation
   {
-    "context": "!((Editor && (mode != full || vim_mode == insert)) || Terminal || search)",
+    "context": "!((Editor && (mode != full || vim_mode == insert || vim_mode == replace)) || Terminal || search)",
     "bindings": {
       // Alias for <leader>ff, because recent files don't exist
       "space f o": "file_finder::Toggle",
@@ -183,7 +183,7 @@
   },
   // Buffers
   {
-    "context": "!((Editor && (mode != full || vim_mode == insert)) || Terminal || search || Dock)",
+    "context": "!((Editor && (mode != full || vim_mode == insert || vim_mode == replace)) || Terminal || search || Dock)",
     "bindings": {
       // Alias for <leader>bc
       "space c": "pane::CloseActiveItem",
@@ -198,7 +198,7 @@
     },
   },
   {
-    "context": "Dock && !Terminal && !(Editor && (mode != full || vim_mode == insert))",
+    "context": "Dock && !Terminal && !(Editor && (mode != full || vim_mode == insert || vim_mode == replace))",
     "bindings": {
       // Alias for <leader>bc
       "space c": "workspace::CloseActiveDock",
@@ -207,7 +207,7 @@
   },
   // Workspace
   {
-    "context": "!((Editor && (mode != full || vim_mode == insert)) || Terminal || search || Dock)",
+    "context": "!((Editor && (mode != full || vim_mode == insert || vim_mode == replace)) || Terminal || search || Dock)",
     "bindings": {
       "space p r": "projects::OpenRecent",
       "space p R": "projects::OpenRemote",
@@ -219,7 +219,7 @@
   },
   // Task runner & Execution
   {
-    "context": "!((Editor && (mode != full || vim_mode == insert)) || Terminal || search || Dock)",
+    "context": "!((Editor && (mode != full || vim_mode == insert || vim_mode == replace)) || Terminal || search || Dock)",
     "bindings": {
       "space r s": "task::Spawn",
       "space r r": ["task::Rerun", { "reevaluate_context": true }],
